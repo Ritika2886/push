@@ -1,0 +1,13 @@
+This is the text file.
+Git push commands are used here.
+the commands are:
+
+git config --global user.name "<Ritika2886>"
+git config --global user.email "<ritikasriram2882006@gmail.com>"
+cd /c/Git.txt/push_commands.txt
+git init
+git add C:/Git.txt/push_commands.txt
+git commit -m "first commit"
+git branch -M main
+git remote add origin 
+git  push -u origin main
